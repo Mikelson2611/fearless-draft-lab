@@ -58,4 +58,4 @@ Public stage data only (not scrim data unless you import it). Role comes from th
 
 ## License
 
-MIT. Data attribution in [LICENSE](LICENSE).
+MIT (code). Data attribution and licenses in [NOTICE.md](NOTICE.md).

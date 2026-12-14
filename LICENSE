@@ -19,7 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-Data: draft records in data/games.json come from Leaguepedia (CC BY-SA 3.0,
-https://lol.fandom.com). Champion names and icons come from Riot Games' Data Dragon.
-This project is not endorsed by or affiliated with Riot Games, Cloud9 or JetBrains.
