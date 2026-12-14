@@ -34,7 +34,6 @@ export function newSeries({ bestOf = 3, mode = 'hard', teamA = 'Cloud9', teamB =
 
 /** which series team (A/B) acts at step i of a game */
 export function teamAt(game, i) { return STEPS[i].side === 'B' ? game.blue : other(game.blue); }
-export function sideOf(game, team) { return game.blue === team ? 'B' : 'R'; }
 export const gameDone = (game) => game.actions.length >= STEPS.length;
 export const stepOf = (game) => (gameDone(game) ? null : STEPS[game.actions.length]);
 
